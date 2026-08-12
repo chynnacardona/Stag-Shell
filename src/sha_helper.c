@@ -7,6 +7,7 @@ int file_sha256(const char *file_path, char *out_hex) {
     FILE *file = fopen(file_path, "rb");
     if (!file) return -1;
 
+    
     //Initialization structure doe OpenSSL to caclulate SHA256 cryptographic hash
     unsigned char hash[SHA256_DIGEST_LENGTH];
     SHA256_CTX sha256;
