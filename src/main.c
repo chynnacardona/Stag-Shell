@@ -2,6 +2,7 @@
 #include <stdlib.h>
 #include <string.h>
 #include <stdbool.h>
+#include <pwd.h>
 #include <unistd.h> //Unlocks fork() and getpid()
 #include <sys/types.h> //Unlocks the pid_t variable type
 #include <sys/wait.h> //Unlocks the wait() synchronization function
@@ -86,8 +87,8 @@ int main() {
         }
 
         if (strcmp(args[0], "trail") == 0) {
-            if (arg_count < 3) {
-                printf("[!] Usage: trail <carved_file_path> <active_file_path>\n");
+            if (arg_count < 2) {
+                printf("[!] Usage: trail <path>\n");
             } else {
                 run_trail(args[1]);
             }
