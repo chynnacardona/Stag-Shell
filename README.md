@@ -34,12 +34,12 @@ _,.ｨｸ´／／::::::::::::::::::_冫､_／　　ヽ、
  ENGINE FUNCTIONS LOG EXECUTED:
 --------------------------------------------
  [✔] crawl    : File Scraping and Recovery
- [✔] log      : Network and IP Audit and 
+ [ ] log      : Network and IP Audit and 
                 Tracking
  [✔] puncture : Secure Shred Ready
                 Target Overwrites Verified
  [✔] pinch    : Disk Triage and Integrity
- [✔] trail    : File Source Tracker
+ [ ] trail    : File Source Tracker
 --------------------------------------------
  STATUS       : Work In Progress
 ============================================
